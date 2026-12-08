@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a12">
+  <title>Football des Légendes — Édition fictive</title>
+  <meta name="description" content="Découvrez une sélection de joueurs et clubs entièrement fictifs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
+      <span class="brand-mark">FL</span>
+      <span><strong>FOOTBALL</strong><small>DES LÉGENDES</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="active" href="#accueil">Accueil</a>
+      <a href="#joueurs">Joueurs</a>
+      <a href="#clubs">Clubs</a>
+      <a href="#a-propos">À propos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> Édition spéciale 2026</p>
+        <h1>L’UNIVERS DU <em>FOOTBALL</em></h1>
+        <p class="hero-copy">Des talents imaginaires, des clubs uniques et une passion qui rassemble tous les terrains.</p>
+        <a class="cta" href="#joueurs">Découvrir les joueurs <b>→</b></a>
+      </div>
+      <div class="hero-score" aria-label="Statistiques">
+        <div><strong>16</strong><span>JOUEURS</span></div>
+        <div><strong>8</strong><span>CLUBS</span></div>
+        <div><strong>4</strong><span>POSTES</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="joueurs">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark"><span></span> Effectif sélectionné</p>
+          <h2>Les joueurs</h2>
+        </div>
+        <div class="filters" aria-label="Filtrer les joueurs">
+          <button class="filter active" data-filter="Tous">Tous</button>
+          <button class="filter" data-filter="Gardien">Gardiens</button>
+          <button class="filter" data-filter="Défenseur">Défenseurs</button>
+          <button class="filter" data-filter="Milieu">Milieux</button>
+          <button class="filter" data-filter="Attaquant">Attaquants</button>
+        </div>
+      </div>
+      <div class="players-grid" id="players-grid"></div>
+    </section>
+
+    <section class="clubs-section" id="clubs">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span> Tour d’Europe imaginaire</p>
+          <h2>Nos clubs fictifs</h2>
+        </div>
+      </div>
+      <div class="clubs-grid">
+        <article><span>01</span><h3>FC des Étoiles</h3><p>Ville de Lumière</p></article>
+        <article><span>02</span><h3>Olympique des Brumes</h3><p>Port des Brumes</p></article>
+        <article><span>03</span><h3>Sporting des Falaises</h3><p>Baie des Cieux</p></article>
+        <article><span>04</span><h3>AS des Aurores</h3><p>Forêt Boréale</p></article>
+      </div>
+    </section>
+
+    <section class="about" id="a-propos">
+      <div class="about-badge">100%<br><span>FICTION</span></div>
+      <div>
+        <p class="eyebrow dark"><span></span> Notre univers</p>
+        <h2>Une passion sans frontières</h2>
+        <p>Ce site présente une ligue imaginaire où chaque joueur, chaque club et chaque parcours ont été créés pour célébrer le football sous toutes ses formes.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#accueil"><span class="brand-mark">FL</span><span><strong>FOOTBALL</strong><small>DES LÉGENDES</small></span></a>
+    <p>© 2026 — Tous les personnages sont fictifs.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
